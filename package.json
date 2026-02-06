@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Parth806.github.io/FEDFUIProject-2",
+  "homepage": "https://github.com/umrikarsushil2007/project2.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

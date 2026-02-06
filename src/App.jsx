@@ -9,7 +9,7 @@ function App() {
   return (
    <div>
     <h1>Welcome to FEDFUI Class</h1>
-    <h2>2500030857-Parth</h2>
+    <h2>2500030941 - Umrikar Sushil Amit</h2>
     <h3>3.1.26</h3>
    </div>
   )
